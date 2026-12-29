@@ -1,0 +1,19 @@
+README.md
+  s_1bb20cc4c54b65::t_c852619b9aee41 9-20
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.10",
+  "base_commit_sha": "95b26015c7ce14722d2f6462af01862a02a4d353",
+  "prompts": {},
+  "sessions": {
+    "s_1bb20cc4c54b65": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "38b8ae06-37a0-41d2-bdc6-e6df42701f52",
+        "model": "unknown"
+      },
+      "human_author": "leo <redfishleap@gmail.com>"
+    }
+  }
+}
